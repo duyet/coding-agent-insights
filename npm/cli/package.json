@@ -33,7 +33,7 @@
     "README.md"
   ],
   "dependencies": {
-    "tar": "^7.4.3"
+    "tar": "^8.0.0"
   },
   "scripts": {
     "postinstall": "node scripts/install.js",
